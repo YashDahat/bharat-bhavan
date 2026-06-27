@@ -1,0 +1,11 @@
+{
+  "generated_at" : "2024-07-29T10:00:00.000Z",
+  "business_name" : "Bharat Bhavan",
+  "base_package" : "com.bharatbhavan",
+  "project_dependencies" : {
+    "spring_boot_starters" : [ "web", "data-jpa", "postgresql", "lombok", "validation", "actuator", "security", "mail" ],
+    "npm_packages" : [ "@tanstack/react-query", "react-hook-form", "zod", "axios", "react-router-dom", "clsx", "date-fns", "@radix-ui/react-dialog", "@radix-ui/react-select", "@radix-ui/react-toast", "@radix-ui/react-label" ]
+  },
+  "files" : [ ],
+  "features" : [ ]
+}
